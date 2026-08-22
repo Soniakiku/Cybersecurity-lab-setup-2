@@ -310,7 +310,7 @@ This laboratory is intended strictly for education purposes only.
 **Soni Prem**\
 Cybersecurity Professional B082
 
-LinkedIn: [https://www.linkedin.com/in/waqaskarim/](https://www.linkedin.com/in/waqaskarim/)
+[https://www.linkedin.com/in/soni-prem-99a96842b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ---
 
